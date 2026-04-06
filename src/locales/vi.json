@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "history": "Lịch sử",
+    "settings": "Cài đặt"
+  },
+  "clip": {
+    "copy": "Sao chép",
+    "pin": "Ghim",
+    "unpin": "Bỏ ghim",
+    "delete": "Xóa",
+    "translate_vi_en": "Dịch VI→EN",
+    "translate_en_vi": "Dịch EN→VI",
+    "summarize": "Tóm tắt",
+    "rewrite_formal": "Viết lại (Trang trọng)",
+    "fix_grammar": "Sửa ngữ pháp",
+    "custom": "Prompt tùy chỉnh…",
+    "copied": "Đã sao chép!",
+    "empty": "Chưa có clip nào. Hãy sao chép nội dung để bắt đầu.",
+    "no_results": "Không tìm thấy kết quả cho \"{{query}}\""
+  },
+  "ai": {
+    "processing": "Đang xử lý…",
+    "done": "Hoàn tất",
+    "error": "Lỗi AI",
+    "no_api_key": "Thêm Anthropic API key trong Cài đặt để dùng tính năng AI.",
+    "rate_limited": "Bị giới hạn tốc độ — đang thử lại…",
+    "timeout": "Yêu cầu hết thời gian",
+    "offline": "Không có kết nối mạng"
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "api_key": "Anthropic API Key",
+    "api_key_placeholder": "sk-ant-…",
+    "api_key_saved": "Đã lưu API key",
+    "api_key_save": "Lưu",
+    "api_key_hint": "Key được lưu an toàn trong OS keychain và không rời khỏi thiết bị của bạn.",
+    "hotkey": "Phím tắt toàn cục",
+    "history_limit": "Giới hạn lịch sử",
+    "history_limit_hint": "Số clip tối đa cần lưu ({{min}}–{{max}})",
+    "language": "Ngôn ngữ",
+    "theme": "Giao diện",
+    "theme_system": "Theo hệ thống",
+    "theme_light": "Sáng",
+    "theme_dark": "Tối"
+  },
+  "error": {
+    "generic": "Có lỗi xảy ra",
+    "db": "Lỗi cơ sở dữ liệu",
+    "network": "Lỗi mạng"
+  }
+}

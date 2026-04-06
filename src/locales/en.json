@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "history": "History",
+    "settings": "Settings"
+  },
+  "clip": {
+    "copy": "Copy",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "delete": "Delete",
+    "translate_vi_en": "Translate VI→EN",
+    "translate_en_vi": "Translate EN→VI",
+    "summarize": "Summarize",
+    "rewrite_formal": "Rewrite (Formal)",
+    "fix_grammar": "Fix Grammar",
+    "custom": "Custom Prompt…",
+    "copied": "Copied!",
+    "empty": "No clips yet. Copy something to get started.",
+    "no_results": "No results for \"{{query}}\""
+  },
+  "ai": {
+    "processing": "Processing…",
+    "done": "Done",
+    "error": "AI Error",
+    "no_api_key": "Add your Anthropic API key in Settings to use AI features.",
+    "rate_limited": "Rate limited — retrying…",
+    "timeout": "Request timed out",
+    "offline": "No internet connection"
+  },
+  "settings": {
+    "title": "Settings",
+    "api_key": "Anthropic API Key",
+    "api_key_placeholder": "sk-ant-…",
+    "api_key_saved": "API key saved",
+    "api_key_save": "Save",
+    "api_key_hint": "Your key is stored securely in the OS keychain and never leaves your device.",
+    "hotkey": "Global Hotkey",
+    "history_limit": "History Limit",
+    "history_limit_hint": "Maximum number of clips to keep ({{min}}–{{max}})",
+    "language": "Language",
+    "theme": "Theme",
+    "theme_system": "System",
+    "theme_light": "Light",
+    "theme_dark": "Dark"
+  },
+  "error": {
+    "generic": "Something went wrong",
+    "db": "Database error",
+    "network": "Network error"
+  }
+}
